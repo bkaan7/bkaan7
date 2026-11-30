@@ -26,11 +26,11 @@ Serdivan Belediyesi Bilgi İşlem Müdürlüğü bünyesinde, şehir hayatını 
 ### ✍️ Son Blog Yazılarım
 
 <!-- BLOG-POST-LIST:START -->
+- [Osman Çavuş: Bir Köy Eğitmeninin Kâğıtları](https://kaangedikli.com/2026/11/29/osman-cavus-bir-koy-egitmeninin-kagitlari/)
 - [Geçmişe Açılan Sekmeler: Tarih Meraklısı İçin Dijital Arşivler](https://kaangedikli.com/2026/11/21/gecmise-acilan-sekmeler-dijital-arsivler/)
 - [kaanOS](https://kaangedikli.com/2026/11/15/kaanos/)
 - [Piri Reis Bir Front-End Geliştirici Olsaydı?](https://kaangedikli.com/2026/06/07/piri-reis-bir-front-end-gelistirici-olsaydi/)
 - [Devasa Şeyler Karşısında Neden Küçülürüz?](https://kaangedikli.com/2026/04/11/devasa-seyler-karsisinda-neden-kuculuruz/)
-- [Kurumsal Envanter Yönetimi: Snipe-IT Kurulumu ve Sistem Entegrasyonları Rehberi](https://kaangedikli.com/2026/04/05/kurumsal-envanter-yonetimi-snipe-it-kurulumu-ve-sistem-entegrasyonlari-rehberi/)
 <!-- BLOG-POST-LIST:END -->
 ---
 
