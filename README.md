@@ -26,11 +26,11 @@ Serdivan Belediyesi Bilgi İşlem Müdürlüğü bünyesinde, şehir hayatını 
 ### ✍️ Son Blog Yazılarım
 
 <!-- BLOG-POST-LIST:START -->
+- [Dinler Tarihi Serisi 1 – Din Nereden Başlar?](https://kaangedikli.com/2026/12/22/din-nereden-baslar/)
 - [Turing’in Sorusu Hâlâ Doğru Soru mu?](https://kaangedikli.com/2026/12/19/turingin-sorusu-hala-dogru-soru-mu/)
 - [Osman Çavuş: Bir Köy Eğitmeninin Kâğıtları](https://kaangedikli.com/2026/11/29/osman-cavus-bir-koy-egitmeninin-kagitlari/)
 - [Geçmişe Açılan Sekmeler: Tarih Meraklısı İçin Dijital Arşivler](https://kaangedikli.com/2026/11/21/gecmise-acilan-sekmeler-dijital-arsivler/)
 - [kaanOS](https://kaangedikli.com/2026/11/15/kaanos/)
-- [Piri Reis Bir Front-End Geliştirici Olsaydı?](https://kaangedikli.com/2026/06/07/piri-reis-bir-front-end-gelistirici-olsaydi/)
 <!-- BLOG-POST-LIST:END -->
 ---
 
