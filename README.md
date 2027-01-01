@@ -26,11 +26,11 @@ Serdivan Belediyesi Bilgi İşlem Müdürlüğü bünyesinde, şehir hayatını 
 ### ✍️ Son Blog Yazılarım
 
 <!-- BLOG-POST-LIST:START -->
+- [Dinler Tarihi Serisi 8 – Akhenaton: Tek Güneş](https://kaangedikli.com/2026/12/31/dinler-tarihi-serisi-8-akhenaton/)
 - [Dinler Tarihi Serisi 7 – Mısır: Ölüm ve Yargı](https://kaangedikli.com/2026/12/30/dinler-tarihi-serisi-7-misir-olum-ve-yargi/)
 - [Dinler Tarihi Serisi 6 – Mısır: Tanrılar ve Firavun](https://kaangedikli.com/2026/12/28/dinler-tarihi-serisi-6-misir-tanrilar-ve-firavun/)
 - [Dinler Tarihi Serisi 5 – Babil ve Asur: Yasa, Yıldızlar ve Kütüphane](https://kaangedikli.com/2026/12/27/dinler-tarihi-serisi-5-babil-ve-asur/)
 - [Dinler Tarihi Serisi 4 – Sümer: Tanrılar, Tufan ve Arpa](https://kaangedikli.com/2026/12/25/dinler-tarihi-serisi-4-sumer/)
-- [Dinler Tarihi Serisi 3 – Şamanizm ve Animizm](https://kaangedikli.com/2026/12/24/dinler-tarihi-serisi-3-samanizm-ve-animizm/)
 <!-- BLOG-POST-LIST:END -->
 ---
 
